@@ -77,4 +77,3 @@ async def echo(message: types.Message):
 
             square_clip = clip.with_effects([Crop(x1=x1, y1=y1, x2=x2, y2=y2)])
             kname = download_path / (name.split('.')[0] + f'_{start}.mp4')
-            square
