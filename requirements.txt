@@ -15,5 +15,5 @@ multidict
 packaging
 pydantic
 python-dotenv
-typing_extensions==4.10.0
-yarl==1.9.4
+typing_extensions
+yarl
